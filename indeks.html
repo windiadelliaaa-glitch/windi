@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kampus SI-3G</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+/* ==== BACKGROUND TEMA COKLAT ==== */
+body {
+    background-color: #d7b89c; /* coklat muda */
+    background-image: url("https://www.transparenttextures.com/patterns/food.png");
+}
+
+/* Card image supaya rapi */
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Button coklat */
+.btn-coffee {
+    background-color: #7a4f2b;
+    color: white;
+}
+.btn-coffee:hover {
+    background-color: #5e3d21;
+    color: white;
+}
+</style>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- NAVBAR -->
+            <nav class="navbar navbar-expand-lg" style="background-color: #5c3d2e;">
+                <div class="container-fluid">
+                  <a class="navbar-brand text-white" href="menu.html">UTAMA</a>
+                  <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                   data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="indeks.html">BERANDA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="profil.html">PROFIL</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                          <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                           data-bs-toggle="dropdown">
+                              PENDUKUNG
+                          </a>
+                          <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="https://www.starbucks.co.id/menu">STARBUCKS</a></li>
+                              <li><a class="dropdown-item" href="https://fore.coffee/id/menu-indo/">FORE COFFEE</a></li>
+                              <li><a class="dropdown-item" href="https://jcodonuts.com/id/en/coffee">J.CO DONUTS</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="#">WEBSITE LAINNYA</a></li>
+                          </ul>
+                        </li>
+                    </ul>
+
+                    <form class="d-flex">
+                      <input class="form-control me-2" type="search" placeholder="Search">
+                      <button class="btn btn-coffee" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+            </nav>
+
+            <!-- SECTION DISCOVER -->
+            <section class="py-5">
+                <div class="container text-center">
+                    <h2 class="mb-3" style="color:#4b2e19; font-weight:bold;">
+                        Discover Our Coffee & Bakery Picks
+                    </h2>
+                    <p class="mb-5" style="color:#3a2617;">
+                        Jelajahi pilihan kopi terbaik dari Starbucks, Fore Coffee, dan J.CO — 
+                        cocok dinikmati kapan saja!
+                    </p>
+
+                    <div class="row g-4">
+
+                        <!-- Card 1 -->
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0" style="border-radius:15px;">
+                                <img src="kopi.png" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="card-title" style="color:#4b2e19;">STARBUCKS</h5>
+                                    <p class="card-text">
+                                        Nikmati minuman premium yang diracik dengan kualitas terbaik.
+                                    </p>
+                                    <a href="home.html" class="btn btn-coffee">Lihat Detail</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0" style="border-radius:15px;">
+                                <img src="kopi1.webp" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="card-title" style="color:#4b2e19;">FORE COFFEE</h5>
+                                    <p class="card-text">
+                                        Kopi lokal berkualitas tinggi dengan rasa khas Nusantara.
+                                    </p>
+                                    <a href="home.html" class="btn btn-coffee">Lihat Detail</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0" style="border-radius:15px;">
+                                <img src="kopi3.webp" class="card-img-top">
+                                <div class="card-body">
+                                    <h5 class="card-title" style="color:#4b2e19;">J.CO DONUTS</h5>
+                                    <p class="card-text">
+                                        Perpaduan donat manis dan minuman kopi yang creamy & refreshing.
+                                    </p>
+                                    <a href="home.html" class="btn btn-coffee">Lihat Detail</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- GARIS PEMISAH -->
+        <hr style="border:3px solid #4b2e19;">
+
+        <!-- CAROUSEL -->
+        <div class="row">
+            <div class="card text-center border-0" style="background-color:#e8d3b8;">
+                <div class="card-header" style="background-color:#4b2e19; color:white;">
+                  Welcome
+                </div>
+
+                <div class="card-body">
+                    <div id="carouselExample" class="carousel slide">
+                        <div class="carousel-inner">
+                          <div class="carousel-item active">
+                            <img src="beranda.jpg" class="d-block w-100">
+                          </div>
+                          <div class="carousel-item">
+                            <img src="beranda1.jpeg" class="d-block w-100">
+                          </div>
+                          <div class="carousel-item">
+                            <img src="beranda2.jpeg" class="d-block w-100">
+                          </div>
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                          <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                          <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+<!-- FOOTER COKLAT -->
+<footer class="mt-5 text-center text-white" style="background-color:#4b2e19; padding:40px 0;">
+    <div class="container">
+
+        <h5 style="font-weight:bold; font-size:20px;">
+            Coffee & Bakery Collection
+        </h5>
+
+        <p>
+            Starbucks • Fore Coffee • J.CO Donuts & Coffee
+        </p>
+
+        <p style="font-size:14px;">
+            Website ini dibuat untuk memenuhi tugas Desain Web Lanjutan — SI 3G
+        </p>
+
+        <div>
+            <a href="menu.html" class="text-white" style="margin:0 12px;">Utama</a>
+            <a href="indeks.html" class="text-white" style="margin:0 12px;">Beranda</a>
+            <a href="home.html" class="text-white" style="margin:0 12px;">Home</a>
+            <a href="profil.html" class="text-white" style="margin:0 12px;">Profil</a>
+        </div>
+
+        <hr style="border:1px solid #ffffff66; width:80%; margin:20px auto;">
+
+        <p style="font-size:13px; opacity:0.9;">
+            © 2025 Windi Adellia — Sistem Informasi 3G  
+            <br>All Rights Reserved
+        </p>
+
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kampus SI-3G</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+/* ================= BODY BACKGROUND ================= */
+body {
+    background-color: #f3e5d8; /* coklat creamy */
+    background-image: url("https://www.transparenttextures.com/patterns/food.png");
+}
+
+/* ================= TABEL ================= */
+.table-coffee {
+    background-color: #fff8f0;
+}
+
+.table-coffee thead {
+    background-color: #8b5e34; /* coklat tua */
+    color: white;
+}
+
+.table-coffee tbody tr:nth-child(even) {
+    background-color: #f0e0d1; /* coklat muda */
+}
+
+.table-coffee tbody tr:nth-child(odd) {
+    background-color: #f7ecdf;
+}
+
+.table-coffee td, .table-coffee th {
+    border: 1px solid #8b5e34;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #6b4226 !important; /* coklat gelap */
+    color: white;
+}
+footer a {
+    color: #ffddb0 !important;
+}
+footer hr {
+    border-color: #ffffff88;
+}
+</style>
+
+<body>
+   <nav class="navbar navbar-expand-lg" style="background-color: #5c3d2e;">
+                <div class="container-fluid">
+                  <a class="navbar-brand text-white" href="menu.html">UTAMA</a>
+                  <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                   data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="indeks.html">BERANDA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="profil.html">PROFIL</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                          <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                           data-bs-toggle="dropdown">
+                              PENDUKUNG
+                          </a>
+                          <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="https://www.starbucks.co.id/menu">STARBUCKS</a></li>
+                              <li><a class="dropdown-item" href="https://fore.coffee/id/menu-indo/">FORE COFFEE</a></li>
+                              <li><a class="dropdown-item" href="https://jcodonuts.com/id/en/coffee">J.CO DONUTS</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="#">WEBSITE LAINNYA</a></li>
+                          </ul>
+                        </li>
+                    </ul>
+
+                    <form class="d-flex">
+                      <input class="form-control me-2" type="search" placeholder="Search">
+                      <button class="btn btn-coffee" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+            </nav>
+
+        <hr style="border: 2px solid #6b4226;">
+
+
+<!-- ============ STARBUCKS TABLE ============= -->
+<h4 class="mt-5 mb-3 text-center">Starbucks</h4>
+<table class="table table-coffee table-bordered">
+    <thead>
+        <tr>
+            <th>NO</th>
+            <th>MENU</th>
+            <th>VARIAN</th>
+            <th>HARGA</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Caramel Macchiato</td>
+            <td>Hot / Iced</td>
+            <td>Rp 55.000 - Rp 65.000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Java Chip Frappuccino</td>
+            <td>Frappuccino Series</td>
+            <td>Rp 60.000 - Rp 72.000</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Vanilla Latte</td>
+            <td>Hot / Iced</td>
+            <td>Rp 50.000 - Rp 62.000</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- ============ FORE COFFEE TABLE ============= -->
+<h4 class="mt-5 mb-3 text-center">Fore Coffee</h4>
+<table class="table table-coffee table-bordered">
+    <thead>
+        <tr>
+            <th>NO</th>
+            <th>MENU</th>
+            <th>VARIAN</th>
+            <th>HARGA</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Aren Latte</td>
+            <td>Signature Aren Series</td>
+            <td>Rp 28.000 - Rp 35.000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Pandan Latte</td>
+            <td>Signature Pandan</td>
+            <td>Rp 30.000 - Rp 36.000</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Caramel Macchiato</td>
+            <td>Hot / Iced</td>
+            <td>Rp 32.000 - Rp 38.000</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- ============ J.CO TABLE ============= -->
+<h4 class="mt-5 mb-3 text-center">J.CO Donuts & Coffee</h4>
+<table class="table table-coffee table-bordered">
+    <thead>
+        <tr>
+            <th>NO</th>
+            <th>MENU</th>
+            <th>VARIAN</th>
+            <th>HARGA</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>JCoccino</td>
+            <td>Hot / Iced</td>
+            <td>Rp 28.000 - Rp 36.000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Iced Chocolate</td>
+            <td>Chocolate Series</td>
+            <td>Rp 30.000 - Rp 38.000</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>JCool Café Latte</td>
+            <td>Frozen Yogurt + Espresso</td>
+            <td>Rp 32.000 - Rp 42.000</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<!-- ============ FOOTER ============= -->
+<footer class="mt-5 text-center text-white p-4">
+    <div class="container">
+
+        <h5 style="font-weight: bold; font-size: 20px;">
+            Coffee & Bakery Collection
+        </h5>
+        <p>
+            Starbucks • Fore Coffee • J.CO Donuts & Coffee
+        </p>
+
+        <p style="font-size: 14px;">
+            Website ini dibuat untuk memenuhi tugas mata kuliah Desain Web Lanjutan – Sistem Informasi 3G
+        </p>
+
+        <div class="mb-3">
+            <a href="menu.html" style="margin: 0 12px; text-decoration: none;">Utama</a>
+            <a href="indeks.html" style="margin: 0 12px; text-decoration: none;">Beranda</a>
+            <a href="home.html" style="margin: 0 12px; text-decoration: none;">Home</a>
+            <a href="profil.html" style="margin: 0 12px; text-decoration: none;">Profil</a>
+        </div>
+
+        <hr style="width: 80%; margin: 20px auto;">
+
+        <p style="font-size: 13px; opacity: 0.9;">
+            © 2025 Windi Adellia — Sistem Informasi 3G  
+            <br>All Rights Reserved
+        </p>
+
+    </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

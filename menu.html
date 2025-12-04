@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kampus SI-3G</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<style>
+    /* ==== BACKGROUND COKLAT ==== */
+    body {
+        background: linear-gradient(135deg, #d2b48c, #f5e6d3); /* coklat muda */
+        background-image: url("https://www.transparenttextures.com/patterns/food.png");
+    }
+
+    /* ==== KOTAK UTAMA ==== */
+    .utama-box {
+        background: #fff8f0;
+        border-radius: 20px;
+        padding: 40px;
+        margin-top: 40px;
+        text-align: center;
+        box-shadow: 0 0 20px rgba(100, 65, 35, 0.4); /* shadow coklat */
+    }
+
+    .utama-title {
+        color: #6b4226;
+        font-weight: bold;
+        font-size: 32px;
+    }
+
+    .utama-sub {
+        color: #5a4634;
+        font-size: 17px;
+        margin-bottom: 20px;
+    }
+
+    /* ==== TOMBOL === */
+    .btn-coffee {
+        background: #8b5a2b;
+        color: white !important;
+        border-radius: 10px;
+        margin: 8px;
+        padding: 10px 25px;
+    }
+
+    .btn-coffee:hover {
+        background: #6b4226;
+        color: white !important;
+    }
+
+    /* ==== NAVBAR ==== */
+    .navbar {
+        background-color: #c7a17a !important;
+    }
+    .navbar a {
+        color: white !important;
+        font-weight: 600;
+    }
+
+    /* ==== FOOTER ==== */
+    footer {
+        background-color: #8b5a2b !important;
+    }
+</style>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+
+           <nav class="navbar navbar-expand-lg" style="background-color: #5c3d2e;">
+                <div class="container-fluid">
+                  <a class="navbar-brand text-white" href="menu.html">UTAMA</a>
+                  <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse"
+                   data-bs-target="#navbarSupportedContent">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="indeks.html">BERANDA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="home.html">HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="profil.html">PROFIL</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                          <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                           data-bs-toggle="dropdown">
+                              PENDUKUNG
+                          </a>
+                          <ul class="dropdown-menu">
+                              <li><a class="dropdown-item" href="https://www.starbucks.co.id/menu">STARBUCKS</a></li>
+                              <li><a class="dropdown-item" href="https://fore.coffee/id/menu-indo/">FORE COFFEE</a></li>
+                              <li><a class="dropdown-item" href="https://jcodonuts.com/id/en/coffee">J.CO DONUTS</a></li>
+                              <li><hr class="dropdown-divider"></li>
+                              <li><a class="dropdown-item" href="#">WEBSITE LAINNYA</a></li>
+                          </ul>
+                        </li>
+                    </ul>
+
+                    <form class="d-flex">
+                      <input class="form-control me-2" type="search" placeholder="Search">
+                      <button class="btn btn-coffee" type="submit">Search</button>
+                    </form>
+                  </div>
+                </div>
+            </nav>
+
+        <hr style="border: 4px #6b4226 double;">
+
+        <!-- KOTAK UTAMA -->
+        <div class="utama-box">
+            <h1 class="utama-title">Menu Utama</h1>
+            <p class="utama-sub">Silakan pilih halaman yang ingin dibuka.</p>
+
+            <a href="indeks.html" class="btn btn-coffee">Beranda</a>
+            <a href="home.html" class="btn btn-coffee">Home</a>
+            <a href="profil.html" class="btn btn-coffee">Profil</a>
+        </div>
+
+
+        <!-- PILIHAN BRAND -->
+        <ul class="nav nav-pills nav-fill mt-4">
+            <li class="nav-item">
+              <a class="nav-link active btn-coffee" href="https://www.starbucks.co.id/menu">STARBUCKS</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link btn-coffee" href="https://fore.coffee/id/menu-indo/">FORE COFFEE</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link btn-coffee" href="https://jcodonuts.com/id/en/coffee">J.CO DONUTS</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link disabled btn-coffee">Disabled</a>
+            </li>
+        </ul>
+
+        <!-- CARD -->
+        <div class="card mt-4" style="width: 18rem;">
+            <img src="utama.png" class="card-img-right" alt="">
+            <div class="card-body">
+            <h5 class="card-title">OUR RAREST COFFEES, ROASTED DAILY</h5>
+            <p class="card-text">
+                We travel the world in search of great coffee. In the process, we discover beans so special and rare
+                that we can’t wait to bring them home and share.
+            </p>
+            <a href="https://www.harvestcakes.com" class="btn btn-coffee">Go somewhere</a>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="mt-5 text-center text-white" style="padding: 40px 0;">
+        <div class="container">
+
+            <h5 style="font-weight: bold; font-size: 20px;">Coffee & Bakery Collection</h5>
+
+            <p>Starbucks • Fore Coffee • J.CO Donuts & Coffee</p>
+
+            <p style="font-size: 14px; margin-bottom: 25px;">
+                Website ini dibuat untuk tugas Desain Web Lanjutan – Sistem Informasi 3G
+            </p>
+
+            <div style="margin-bottom: 20px;">
+                <a href="menu.html" class="text-white mx-2">Utama</a>
+                <a href="indeks.html" class="text-white mx-2">Beranda</a>
+                <a href="home.html" class="text-white mx-2">Home</a>
+                <a href="profil.html" class="text-white mx-2">Profil</a>
+            </div>
+
+            <hr style="border: 1px solid #ffffff77; width: 80%; margin: 20px auto;">
+
+            <p style="font-size: 13px; opacity: 0.9;">
+                © 2025 Windi Adellia — Sistem Informasi 3G  
+                <br>All Rights Reserved
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- SCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>
